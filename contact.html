@@ -27,6 +27,9 @@
   <link rel="preload" href="assets/images/krispay-logo-header.png" as="image">
   <link rel="stylesheet" href="assets/css/styles.css">
   <script>document.documentElement.classList.add("js");</script>
+  <noscript>
+    <style>.form-submit{display:none}</style>
+  </noscript>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -78,7 +81,7 @@
             <h2 id="form-heading">Send us a message</h2>
             <p class="form-intro">Prefer to write directly? Email <a href="mailto:info@krispay.net">info@krispay.net</a>. Otherwise, share a few details and we'll take it from there.</p>
 
-            <form data-contact-form action="mailto:info@krispay.net" method="post" enctype="text/plain">
+            <form data-contact-form>
               <div class="form-grid">
                 <div class="field">
                   <label for="name">Full name</label>
@@ -115,7 +118,7 @@
               </div>
 
               <div class="form-foot">
-                <button class="btn btn--primary" type="submit">
+                <button class="btn btn--primary form-submit" type="submit">
                   Prepare email
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
                 </button>
