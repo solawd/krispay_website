@@ -1,0 +1,10 @@
+# Large source documents — not part of the published website
+Krispay - Engineering Capability and Test Devices.pdf
+Krispay - Engineering Capability and Test Devices.pptx
+KrispayLogoLatest.jpeg
+
+# macOS
+.DS_Store
+
+# Local deployment staging
+/dist/
